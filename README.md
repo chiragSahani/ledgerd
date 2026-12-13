@@ -27,7 +27,7 @@ Money code has strict rules: balances must never go negative by mistake, amounts
 ## Run it
 
 ```bash
-git clone https://github.com/[your-username]/ledgerd.git
+git clone https://github.com/chiragSahani/ledgerd.git
 cd ledgerd
 go run .
 ```
