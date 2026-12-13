@@ -43,6 +43,4 @@ Requires Go [your version, check with `go version`].
 
 Add tests first, then move from in-memory accounts to a real database.
 
-## About me
 
-[Your name], backend engineer, switching to Go. [LinkedIn link]
